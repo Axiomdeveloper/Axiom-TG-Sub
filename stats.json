@@ -1,9 +1,9 @@
 {
   "version": 1,
   "brand": "Axiom TG",
-  "lastRun": "2026-12-17T23:32:41+00:00",
-  "total": 209,
-  "fresh24h": 117,
+  "lastRun": "2026-12-18T05:05:20+00:00",
+  "total": 224,
+  "fresh24h": 129,
   "users": 0,
   "hits": 0,
   "updateEveryHours": 5,
@@ -32,22 +32,22 @@
     },
     {
       "id": "prrofile_purple",
-      "count": 28,
+      "count": 32,
       "fresh": 10,
       "ok": true,
       "error": null
     },
     {
       "id": "V2rayBaaz",
-      "count": 27,
-      "fresh": 20,
+      "count": 29,
+      "fresh": 22,
       "ok": true,
       "error": null
     },
     {
       "id": "V2rayNGX",
-      "count": 0,
-      "fresh": 0,
+      "count": 9,
+      "fresh": 11,
       "ok": true,
       "error": null
     },

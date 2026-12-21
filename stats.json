@@ -1,9 +1,9 @@
 {
   "version": 1,
   "brand": "Axiom TG",
-  "lastRun": "2026-12-20T23:23:29+00:00",
-  "total": 268,
-  "fresh24h": 122,
+  "lastRun": "2026-12-21T05:19:20+00:00",
+  "total": 251,
+  "fresh24h": 130,
   "users": 0,
   "hits": 0,
   "updateEveryHours": 5,
@@ -11,14 +11,14 @@
   "perChannel": [
     {
       "id": "vpn_Click",
-      "count": 155,
+      "count": 147,
       "fresh": 62,
       "ok": true,
       "error": null
     },
     {
       "id": "FreakConfig",
-      "count": 10,
+      "count": 12,
       "fresh": 33,
       "ok": true,
       "error": null
@@ -32,22 +32,22 @@
     },
     {
       "id": "prrofile_purple",
-      "count": 33,
+      "count": 20,
       "fresh": 9,
       "ok": true,
       "error": null
     },
     {
       "id": "V2rayBaaz",
-      "count": 29,
-      "fresh": 19,
+      "count": 27,
+      "fresh": 21,
       "ok": true,
       "error": null
     },
     {
       "id": "V2rayNGX",
-      "count": 8,
-      "fresh": 0,
+      "count": 13,
+      "fresh": 7,
       "ok": true,
       "error": null
     },
@@ -60,7 +60,7 @@
     },
     {
       "id": "v2ray26",
-      "count": 3,
+      "count": 2,
       "fresh": 1,
       "ok": true,
       "error": null

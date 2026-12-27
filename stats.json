@@ -1,9 +1,9 @@
 {
   "version": 1,
   "brand": "Axiom TG",
-  "lastRun": "2026-12-26T23:34:25+00:00",
-  "total": 171,
-  "fresh24h": 93,
+  "lastRun": "2026-12-27T05:30:00+00:00",
+  "total": 179,
+  "fresh24h": 97,
   "users": 0,
   "hits": 0,
   "updateEveryHours": 5,
@@ -18,8 +18,8 @@
     },
     {
       "id": "FreakConfig",
-      "count": 3,
-      "fresh": 22,
+      "count": 8,
+      "fresh": 30,
       "ok": true,
       "error": null
     },
@@ -39,7 +39,7 @@
     },
     {
       "id": "V2rayBaaz",
-      "count": 33,
+      "count": 36,
       "fresh": 25,
       "ok": true,
       "error": null
